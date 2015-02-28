@@ -7,10 +7,9 @@ Drop a message to George if you found the server is down!
 
 [Projects.pdf](Projects.pdf)
 
+<!-- [FCore: From System F to Java Efficiently!](PLDISubmission.pdf) -->
 
-[FCore: From System F to Java Efficiently!](PLDISubmission.pdf)
-
-Paper documenting some of the basic components and techniques used in the backend. 
+<!-- Paper documenting some of the basic components and techniques used in the backend. --> 
 
 ## Activities
 
