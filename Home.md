@@ -5,10 +5,10 @@ Drop a message to George if you found the server is down!
 
 ## Papers and Presentations
 
-[Projects.pdf](https://bitbucket.org/brunosoliveira/systemfcompiler/downloads/Projects.pdf)
+[Projects.pdf](Projects.pdf)
 
 
-[FCore: From System F to Java Efficiently!](https://bitbucket.org/brunosoliveira/systemfcompiler/downloads/PLDISubmission.pdf)
+[FCore: From System F to Java Efficiently!](PLDISubmission.pdf)
 
 Paper documenting some of the basic components and techniques used in the backend. 
 
