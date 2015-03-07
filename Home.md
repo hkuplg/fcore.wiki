@@ -29,32 +29,12 @@ Drop a message to George if you found the server is down!
 
 [Quick and Dirty Fixes](Quick_and_Dirty)
 
-[Benchmarks](Benchmarks)
-
 [Binding Project](Binding) 
 
 [Interoperability Project](Interopt) 
 
 [Testing](Testing)
 
-[Hybrid approach applied to naive translation of interfact.sf](Hybrid approach applied to naive translation of interfact.sf)
-
-[Hybrid approach applied to naive translation of tailfact.sf](Hybrid approach applied to naive translation of tailfact.sf)
-
-[Hybrid approach applied to naive translation of fibo.sf](Hybrid approach applied to naive translation of fibo.sf)
-
-[Preliminary conclusions, benefits, and potential drawbacks](Preliminary conclusions, benefits, and potential drawbacks)
-
-[SuperTODO](SuperTODO)
-
 [George's Plan](George's Plan)
 
 [Unboxing examples](Unboxing examples)
-
-## Summer Intern Logs
-[Jerry's daylog and notes](Jerry's daylog and notes)
-
-[Huang's daylog and notes](Huang's daylog and notes)
-
-##Random
-[SPLASH2014 log](SPLASH2014 log)
